@@ -1,0 +1,6 @@
+Brent_USD_bbl,GDP_Growth_Level_pct,GDP_Impact_pp,Demand_Destruction_Low_mbd,Demand_Destruction_High_mbd,Supply_Response_Low_mbd,Supply_Response_High_mbd,CPI_Impact_pp,CPI_Note,Regime,Source
+80,3.1,-0.4,0.1,0.2,0.1,0.1,0.46,,Linear drag,EQ4 (GDP) / EQ5 (CPI) / Sec 4.2 (channels)
+100,2.7,-0.8,0.4,0.7,0.2,0.3,1.24,,Stress zone,EQ4 (GDP) / EQ5 (CPI) / Sec 4.2 (channels)
+130,2.1,-1.4,0.7,1.2,0.3,0.5,3.01,peak,Threshold,EQ4 (GDP) / EQ5 (CPI) / Sec 4.2 (channels)
+160,1.38,-2.12,1.8,2.8,0.5,0.8,2.85,,TVAR switch,EQ4 (GDP) / EQ5 (CPI) / Sec 4.2 (channels)
+200,-1.82,-5.32,3.5,5.0,0.8,1.2,2.42,,Collapse,EQ4 (GDP) / EQ5 (CPI) / Sec 4.2 (channels)

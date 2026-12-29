@@ -1,0 +1,7 @@
+Year,EV_Sales_Millions,Fleet_Millions,Oil_Displaced_mbd,Fleet_Share_Pct,YoY_Growth_Pct,Type
+2021,6.8,18.0,0.5,1.3,108,Actual
+2022,10.5,28.0,0.7,2.0,55,Actual
+2023,14.2,42.0,1.0,3.0,35,Actual
+2024,17.1,58.0,1.3,4.0,30,Actual
+2025,20.0,75.0,1.8,5.0,38,Estimate
+2030,45.0,250.0,5.4,15.0,,Forecast

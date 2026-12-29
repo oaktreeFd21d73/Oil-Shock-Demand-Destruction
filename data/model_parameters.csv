@@ -1,0 +1,31 @@
+equation_id,equation_name,param_key,symbol,value,units,description
+EQ0,Direct CPI Pass-Through,alpha,alpha,0.02,pp per $/bbl,Energy intensity of consumer basket
+EQ1,TVAR Growth Model,beta1,beta_1,-0.025,pp per % dP,Low-regime GDP coefficient
+EQ1,TVAR Growth Model,beta2,beta_2,-0.12,pp per % dP,High-regime GDP coefficient
+EQ1,TVAR Growth Model,threshold,P*,160,USD/bbl,TVAR regime-switch threshold
+EQ2,Non-Linear Convex CPI,phi1,phi_1,0.03,pp per % dP,Linear pass-through coefficient
+EQ2,Non-Linear Convex CPI,phi2,phi_2,0.0015,pp per (% dP)^2,Quadratic acceleration coefficient
+EQ2,Non-Linear Convex CPI,gamma_t,gamma_t,0.8,pp,Expectations de-anchoring jump
+EQ2,Non-Linear Convex CPI,threshold,P*,160,USD/bbl,CPI regime-switch threshold
+EQ3,Piecewise CPI Threshold,alpha,alpha,0.02,pp per $/bbl,"Linear coefficient, moderate moves"
+EQ3,Piecewise CPI Threshold,beta,beta,0.003,pp per ($/bbl)^2,Convexity coefficient above threshold
+EQ3,Piecewise CPI Threshold,P_base,P_base,50,USD/bbl,"Baseline price, zero inflationary impact"
+EQ3,Piecewise CPI Threshold,threshold,P*,160,USD/bbl,Inflection point
+EQ3,Piecewise CPI Threshold,dCPI_160,dCPI_160,2.2,pp,Cumulative impact at inflection = alpha*(160-50)
+EQ4,Piecewise GDP Destruction,G0,G_0,3.5,pct,Baseline potential GDP growth
+EQ4,Piecewise GDP Destruction,delta,delta,0.02,pp per $/bbl,Linear drag coefficient
+EQ4,Piecewise GDP Destruction,kappa,kappa,0.0008,pp per ($/bbl)^2,Destruction coefficient above threshold
+EQ4,Piecewise GDP Destruction,P_base,P_base,60,USD/bbl,Neutral oil price
+EQ4,Piecewise GDP Destruction,threshold,P*,130,USD/bbl,Growth destruction threshold
+EQ5,Integrated CPI Model,alpha,alpha,0.015,pp per $/bbl,"Primary pass-through, Regime 1"
+EQ5,Integrated CPI Model,beta,beta,0.0004,pp per ($/bbl)^2,"Secondary effect multiplier, Regime 1"
+EQ5,Integrated CPI Model,gamma,gamma,0.001,pp per ($/bbl)^1.5,"Contractionary drag, Regime 2"
+EQ5,Integrated CPI Model,P0,P_0,60,USD/bbl,Neutral oil price
+EQ5,Integrated CPI Model,threshold,P*,130,USD/bbl,Demand destruction onset
+EQ5,Integrated CPI Model,exponent,n,1.5,dimensionless,Contractionary drag exponent
+ZONE,Price Regime Bands,stress_low,,80,USD/bbl,Stress zone lower bound
+ZONE,Price Regime Bands,stress_high,,100,USD/bbl,Stress zone upper bound
+ZONE,Price Regime Bands,dd_low,,100,USD/bbl,Demand destruction zone lower bound
+ZONE,Price Regime Bands,dd_high,,170,USD/bbl,Demand destruction zone upper bound
+ZONE,Price Regime Bands,tvar_threshold,,130,USD/bbl,Growth destruction threshold line
+ZONE,Price Regime Bands,collapse_threshold,,160,USD/bbl,Systemic collapse threshold line
